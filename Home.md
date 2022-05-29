@@ -1,10 +1,10 @@
 # Welcome to the metatoc wiki!
-----
+
 # Community Meetings
-----
+
 ## Meeting Information
 
-----
+
 **The community meeting runs bi-weekly on**：Wednesday: 10:00 AM - 10:30 AM China Time
 
 
@@ -12,6 +12,11 @@ The meeting is typically comprised of 3 parts:
 * Discuss  the project schedule.
 * Review and address concerns for any open pull requests.
 * Open discussion
+
+**Meeting Invitation**:
+* Join Zoom Meeting：https://zoom.us/j/96317415040?pwd=eHRqN3ZUZ05nU2xud0dSSTVtVXMzZz09  
+* Meeting Number：963 1741 5040  
+* Access Code：P8qcPc    
 
 **Meeting Agenda**: Read, comment, or add agenda items on the [Meeting Notes]
 
