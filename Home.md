@@ -13,8 +13,8 @@ The meeting is typically comprised of 3 parts:
 * Review and address concerns for any open pull requests.
 * Open discussion
 
-**Meeting Invitation**:
-* Join Zoom Meeting：https://zoom.us/j/96317415040?pwd=eHRqN3ZUZ05nU2xud0dSSTVtVXMzZz09  
+**Meeting Invitation**：  
+* Join [![image](https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white)](https://zoom.us/j/96317415040?pwd=eHRqN3ZUZ05nU2xud0dSSTVtVXMzZz09  )    Meeting：https://zoom.us/j/96317415040?pwd=eHRqN3ZUZ05nU2xud0dSSTVtVXMzZz09  
 * Meeting Number：963 1741 5040  
 * Access Code：P8qcPc    
 
