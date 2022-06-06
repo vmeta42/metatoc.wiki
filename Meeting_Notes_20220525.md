@@ -12,3 +12,11 @@
   1. 华勇：MetaToc logo样式已通过投票确认，后续需更新一版彩色logo；
   1. 苏立权：调研podman代替docker compose 的可行性；
   1. 因疫情影响，MetaToc线下架构讨论暂延期2周；
+
+**后续跟进工作**  
+| 任务                                                                                          | 负责人 | 预计完成时间 |
+| :-------------------------------------------------------------------------------------------- | :----- | :---------- |
+| [violas链针对metatoc的客户端](https://github.com/vmeta42/metatoc/issues/10)                    | 黄兴阁 | 2022.06.08  |
+| [搭建violas服务器，实现添加和查询数据读写权限功能](https://github.com/vmeta42/metatoc/issues/12) | 苏立权 | 2022.06.08  |
+| [调试nats功能](https://github.com/vmeta42/metatoc/issues/11)                                  | 刘昊   | 2022.06.08  |
+| MetaToc线下架构讨论                                                                            | 华勇   | 2022.06.15  |
