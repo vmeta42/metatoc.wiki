@@ -29,3 +29,4 @@ The meeting is typically comprised of 3 parts:
 |2022.06.08|@huang xing ge |[ Meeting_Notes_20220608](https://github.com/vmeta42/metatoc/wiki/Meeting_Notes_20220608)|
 |2022.06.22|@huang xing ge|[ Meeting_Notes_20220622](https://github.com/vmeta42/metatoc/wiki/Meeting_Notes_20220622)|
 |2022.07.06|@huang xing ge|[ Meeting_Notes_20220706](https://github.com/vmeta42/metatoc/wiki/Meeting_Notes_20220706)|
+|2022.07.20|@huang xing ge|[ Meeting_Notes_20220720](https://github.com/vmeta42/metatoc/wiki/Meeting_Notes_20220720)|
