@@ -1,4 +1,4 @@
-# Welcome to the metatoc wiki!
+# Welcome To The MetaToc Wiki!
 
 # Community Meetings
 
