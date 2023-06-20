@@ -14,9 +14,14 @@ The meeting is typically comprised of 3 parts:
 * Open discussion
 
 **Meeting Invitation**：  
-* Join [![image](https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white)](https://zoom.us/j/96317415040?pwd=eHRqN3ZUZ05nU2xud0dSSTVtVXMzZz09  )    Meeting：https://zoom.us/j/96317415040?pwd=eHRqN3ZUZ05nU2xud0dSSTVtVXMzZz09  
+**Join [![image](https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white)](https://zoom.us/j/96317415040?pwd=eHRqN3ZUZ05nU2xud0dSSTVtVXMzZz09  )Meeting：** https://zoom.us/j/96317415040?pwd=eHRqN3ZUZ05nU2xud0dSSTVtVXMzZz09  
 * Meeting Number：963 1741 5040  
 * Access Code：12345678   
+
+**Join Tencent Meeting**：https://meeting.tencent.com/dm/aV1zhyt4XClZ   
+* Meeting Number：798-5845-8078   
+* Access Code：123456   
+
 
 **Meeting Agenda**: Read, comment, or add agenda items on the [Meeting Notes]
 
