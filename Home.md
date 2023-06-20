@@ -18,7 +18,7 @@ The meeting is typically comprised of 3 parts:
 * Meeting Number：963 1741 5040  
 * Access Code：12345678   
 
-**Join Tencent Meeting**：https://meeting.tencent.com/dm/aV1zhyt4XClZ   
+**Join Tencent Meeting**：https://meeting.tencent.com/dm/RpNjVKMSuG9o  
 * Meeting Number：798-5845-8078   
 * Access Code：123456   
 
